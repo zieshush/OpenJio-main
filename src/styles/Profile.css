@@ -1,0 +1,180 @@
+.profile-page {
+  width: 90%;
+  max-width: 700px;
+  margin: 35px auto;
+  background: white;
+  border-radius: 18px;
+  padding: 35px;
+  border: 1px solid #ececec;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+}
+
+.profile-back-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  transition: 0.25s;
+}
+
+.profile-back-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.profile-header {
+  text-align: center;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #ececec;
+  margin-bottom: 25px;
+}
+
+.profile-header h1 {
+  color: #1f2937;
+  font-size: 2rem;
+  margin: 0;
+}
+
+.you-badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 4px 14px;
+  background: #dbeafe;
+  color: #2563eb;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.vouch-count {
+  margin: 18px 0;
+  font-size: 1.1rem;
+  color: #374151;
+  font-weight: 500;
+}
+
+.vouch-btn,
+.vouched-btn {
+  width: auto;
+  padding: 13px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.vouch-btn {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+}
+
+.vouch-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+.vouched-btn {
+  background: #22c55e;
+  color: white;
+  cursor: default;
+}
+
+.hosted-by-link {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.hosted-by-link:hover {
+  text-decoration: underline;
+}
+
+.events-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.event-card {
+  background: white;
+  border: 1px solid #ececec;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: all 0.25s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(37, 99, 235, 0.15);
+}
+
+.event-card h3 {
+  color: #2563eb;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.event-card p {
+  color: #444;
+  margin: 6px 0;
+}
+.vouch-label {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 16px;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.vouch-progress {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 6px;
+}
+.avatar-wrapper {
+  position: relative;
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 15px;
+}
+
+.profile-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ececec;
+}
+
+.avatar-edit-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 32px;
+  height: 32px;
+  background: #2563eb;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  cursor: pointer;
+  border: 2px solid white;
+}
+
+.avatar-edit-btn:hover {
+  background: #1d4ed8;
+}

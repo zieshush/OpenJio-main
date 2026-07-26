@@ -1,0 +1,149 @@
+.create-event {
+  min-height: 100vh;
+  background: #f5f7fb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.create-event-card {
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.create-event-card h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #222;
+}
+
+.subtitle {
+  margin-top: 8px;
+  margin-bottom: 30px;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.create-event form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.create-event label {
+  font-weight: 600;
+  color: #333;
+}
+
+.create-event input,
+.create-event select,
+.create-event textarea {
+  width: 100%;
+  padding: 13px 15px;
+  font-size: 1rem;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
+  outline: none;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+  background: white;
+}
+
+.create-event input:focus,
+.create-event select:focus,
+.create-event textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.create-event textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Date + Time */
+.datetime-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 18px;
+}
+
+.datetime-row div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.cancel-btn,
+.create-btn {
+  border: none;
+  border-radius: 10px;
+  padding: 12px 28px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cancel-btn {
+  background: #e5e7eb;
+  color: #333;
+}
+
+.cancel-btn:hover {
+  background: #d1d5db;
+}
+
+.create-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.create-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.create-btn:active,
+.cancel-btn:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .create-event-card {
+    padding: 28px 22px;
+  }
+
+  .datetime-row {
+    grid-template-columns: 1fr;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  .cancel-btn,
+  .create-btn {
+    width: 100%;
+  }
+}
+
+.create-event textarea {
+  resize: vertical;
+  min-height: 120px;
+  font-family: inherit;
+  line-height: 1.5;
+}

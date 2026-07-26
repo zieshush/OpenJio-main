@@ -1,0 +1,179 @@
+/* =========================
+   Page
+========================= */
+
+.my-events {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 40px 0;
+  font-family: "Inter", sans-serif;
+}
+
+.my-events-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.my-events h1 {
+  text-align: center;
+  color: #1f2937;
+  font-size: 2.3rem;
+  margin-bottom: 40px;
+}
+
+.my-events h2 {
+  color: #2563eb;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-size: 1.7rem;
+}
+
+/* =========================
+   Back Button
+========================= */
+
+.back-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  transition: 0.25s;
+}
+
+.back-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   Event Grid
+========================= */
+
+/* =========================
+   Event Grid
+========================= */
+
+section {
+  margin-bottom: 50px;
+}
+
+section .events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 22px;
+}
+
+.event-card {
+  background: white;
+  border-radius: 18px;
+  padding: 22px;
+  border: 1px solid #ececec;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.event-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px rgba(37,99,235,0.15);
+}
+
+.event-card h3 {
+  color: #2563eb;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.event-card p {
+  margin: 6px 0;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* =========================
+   Buttons
+========================= */
+
+.cancel-btn,
+.leave-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+/* Cancel Event */
+
+.cancel-btn {
+  background: #ef4444;
+}
+
+.cancel-btn:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* Leave Event */
+
+.leave-btn {
+  background: #f59e0b;
+}
+
+.leave-btn:hover {
+  background: #d97706;
+  transform: translateY(-2px);
+}
+
+/* =========================
+   Empty Text
+========================= */
+
+.my-events p {
+  color: #555;
+}
+
+section > p {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  color: #777;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+
+  .my-events-container {
+    width: 95%;
+  }
+
+  .my-events h1 {
+    font-size: 2rem;
+  }
+
+  .my-events h2 {
+    font-size: 1.5rem;
+  }
+
+  .event-card {
+    padding: 20px;
+  }
+
+}
